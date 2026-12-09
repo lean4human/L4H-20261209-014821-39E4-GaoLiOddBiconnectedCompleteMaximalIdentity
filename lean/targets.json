@@ -24,6 +24,30 @@
           "value": "这个问题旨在刻画所有满足如下性质的奇数阶双连通图：无论选哪个顶点作汇点，其最大稳定配置在沙堆群中都代表零元。"
         }
       },
+      "review": {
+        "boundary_cases": "The nontrivial graph convention excludes order one. At order three C_3 and K_3 coincide.",
+        "correspondence": {
+          "conclusion": "It is isomorphic to C_n or K_n. The positive direction for these families is Proposition 3.2.",
+          "correspondence": "Relabeling on Fin n preserves adjacency, deletion, degree and the integer equations. Recurrence and the quotient identify those equations with the recurrent identity at each sink. A complete graph on Fin n is the top graph.",
+          "definitions": "Section 2 gives the graph conventions, maximal stable configuration and reduced integer Laplacian quotient. Definitions 3.1–3.3 give the sink property, its all-sink quantifier, and biconnectivity.",
+          "hypotheses": "The finite simple graph has odd order greater than one. It is connected, stays connected under any single vertex deletion, and satisfies the identity condition with each vertex as sink.",
+          "reviewer": "site-review-DbR8dMmSkNHHxJPrr_sapcNcJ-8jbINQ30FH7mzEjqM",
+          "scope": "Question 3.5 concerns every odd order. Conjectures 5.3, 6.2 and 6.4 in the same version separately concern leaf extension and two graph product families.",
+          "source_statement": "Yibo Gao and Rupert Li, Compatible Recurrent Identities of the Sandpile Group and Maximal Stable Configurations, arXiv:2008.10079v1 (23 August 2020), Section 3, Question 3.5, p. 11. https://arxiv.org/html/2008.10079v1#S3.Thmtheorem5"
+        },
+        "dependencies": "Mathlib CycleGraph and LapMatrix provide the standard graph definitions. The frozen file independently compiled on Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "Finite simple graphs labeled on Fin n at odd n greater than one. Firing vectors take integer values on the non-sink vertices for the chosen sink.",
+        "evidence": {
+          "audit_sha256": "6df15dfe2ff7106d3e08379aaad34e5b899f35c4ca9d44dd3255f5ae4c3ebde0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "90197cadc605ecb299a9d6e9bf1d0ca53ef2e0235a8819a25b9ec2a66e871b49"
+        },
+        "nonvacuity": "At each admissible order the two graph families satisfy the assumptions by biconnectivity and Proposition 3.2.",
+        "preparer": "site-publication-8d421588a62b8d7110b9f7398bce74d95fc1478b",
+        "reviewer": "site-review-DbR8dMmSkNHHxJPrr_sapcNcJ-8jbINQ30FH7mzEjqM",
+        "source_sha256": "64967eef78d08ec6e19584f5059dad84dbaa24347e1e4e92aac3b071636b43ba",
+        "target_digest": "5aeae93cc12880323841136140b410e3ffc8f358b3fb731195db1c116b4c80ac"
+      },
       "source": {
         "authors": [
           "Yibo Gao",
@@ -35,7 +59,7 @@
         "revision": "8d421588a62b8d7110b9f7398bce74d95fc1478b",
         "sha256": "64967eef78d08ec6e19584f5059dad84dbaa24347e1e4e92aac3b071636b43ba"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5aeae93cc12880323841136140b410e3ffc8f358b3fb731195db1c116b4c80ac"
     }
   }
