@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-014821-39E4-GaoLiOddBiconnectedCompleteMaximalIdentity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(G\\) be a finite simple biconnected graph with an odd number \\(n>1\\) of vertices. Suppose \\(G\\) has the complete maximal identity property. Must \\(G\\) be isomorphic to the cycle \\(C_n\\) or the complete graph \\(K_n\\)?",
+          "title": "Complete Maximal Identity on Odd-Order Biconnected Graphs (Gao–Li, Question 3.5)",
+          "value": "This would classify all odd-order biconnected graphs whose maximal stable configuration represents zero in the sandpile group for every choice of sink."
+        },
+        "zh": {
+          "statement": "设 \\(G\\) 是有奇数个顶点的有限双连通简单图，顶点数为 \\(n>1\\)。若 \\(G\\) 具有完全最大恒等元性质，\\(G\\) 是否必与圈图 \\(C_n\\) 或完全图 \\(K_n\\) 同构？",
+          "title": "奇数阶双连通图的完全最大恒等元性质（Gao–Li 问题 3.5）",
+          "value": "这个问题旨在刻画所有满足如下性质的奇数阶双连通图：无论选哪个顶点作汇点，其最大稳定配置在沙堆群中都代表零元。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Yibo Gao",
+          "Rupert Li"
+        ],
+        "locator": "arXiv:2008.10079v1, §3, Question 3.5, printed p. 11",
+        "path": "README.md",
+        "prior_credit": "Gao and Li prove in Proposition 3.2 that odd cycles and complete graphs have the complete maximal identity property. On p. 11 they report a search of all biconnected graphs through order 11 and pose the unbounded exclusion in Question 3.5.",
+        "revision": "8d421588a62b8d7110b9f7398bce74d95fc1478b",
+        "sha256": "64967eef78d08ec6e19584f5059dad84dbaa24347e1e4e92aac3b071636b43ba"
+      },
+      "state": "preparing",
+      "target_digest": "5aeae93cc12880323841136140b410e3ffc8f358b3fb731195db1c116b4c80ac"
+    }
+  }
 }
