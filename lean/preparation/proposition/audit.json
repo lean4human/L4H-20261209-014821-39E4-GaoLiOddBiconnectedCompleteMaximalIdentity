@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The source excludes order one by its nontrivial graph convention. The least odd order allowed is three.",
+      "clause": "odd-biconnected-simple-graphs",
+      "conclusion": "The graph domain agrees with the source conventions and the biconnectivity condition for Question 3.5.",
+      "definitions": "Mathlib SimpleGraph is undirected and loopless. The graph induced on the vertices unequal to v removes v and all its incident edges.",
+      "dependencies": "Mathlib SimpleGraph.Connected, SimpleGraph.induce and Fin.",
+      "hypotheses": "The finite graph is connected and remains connected after each single vertex deletion. Every finite graph of order n can be relabeled on Fin n.",
+      "nonvacuity": "The triangle is connected and deleting any vertex leaves an edge.",
+      "quantifiers": "The final definition ranges over every natural n and every simple graph on Fin n, conditional on 1 < n and odd n. Deletion is tested at every vertex.",
+      "scope_and_credit": "Gao and Li, arXiv:2008.10079v1, Section 2 p. 2 and Definition 3.3 p. 11.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A non-sink vertex adjacent to s retains its edge to s in its Laplacian diagonal degree and in its maximal stable chip count. The row and column of s are omitted.",
+      "clause": "maximal-identity-at-each-sink",
+      "conclusion": "The integer equation at every sink is equivalent to the complete maximal identity property in Definition 3.2.",
+      "definitions": "The Laplacian entry comes from the full graph. Restricting the sum and the row to non-sink vertices gives the principal submatrix L_s. The right side is the integer cast of the full degree minus one.",
+      "dependencies": "Mathlib SimpleGraph.lapMatrix over ℤ, graph degree, and finite sums over the subtype of non-sink vertices.",
+      "hypotheses": "Connectedness supplies the usual sandpile setup. The maximal stable configuration is recurrent, and its class is zero exactly when it belongs to the integer image of L_s.",
+      "nonvacuity": "The complete graph K_n admits the constant integer firing vector n − 2 at each sink, since each row of its reduced Laplacian sums to one.",
+      "quantifiers": "The implication tests every sink s. For each s it asks for an integer-valued function on all non-sink vertices, with one equality per non-sink vertex.",
+      "scope_and_credit": "The quotient and recurrence correspondence are in Section 2 pp. 3–5. The maximal identity criterion and all-sink condition are Lemma 3.1 and Definitions 3.1–3.2 pp. 7–8.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order three the cycle and the complete graph coincide. The disjunction allows this overlap.",
+      "clause": "classification-question",
+      "conclusion": "The implication expresses the unbounded exclusion in Question 3.5. Proposition 3.2 supplies the positive direction for both families.",
+      "definitions": "Nonempty of a graph isomorphism to cycleGraph n expresses C_n up to relabeling. G = top expresses the complete graph, since an isomorphism to K_n forces adjacency between every pair of distinct vertices.",
+      "dependencies": "Mathlib cycleGraph and graph isomorphisms, alongside the two preceding local definitions.",
+      "hypotheses": "The target requires odd order, biconnectivity, and the complete maximal identity property.",
+      "nonvacuity": "Proposition 3.2 gives examples at each admissible order. The authors report a search through order 11, and the target places no upper bound on n.",
+      "quantifiers": "For every graph meeting the domain and all-sink assumptions, the conclusion asks for one of the two graph types.",
+      "scope_and_credit": "Gao and Li, Question 3.5 on p. 11. Their Proposition 3.2 on p. 8 establishes the positive families.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "90197cadc605ecb299a9d6e9bf1d0ca53ef2e0235a8819a25b9ec2a66e871b49",
+  "repository": "lean4human/L4H-20261209-014821-39E4-GaoLiOddBiconnectedCompleteMaximalIdentity",
+  "reviewer_operation": "site-review-DbR8dMmSkNHHxJPrr_sapcNcJ-8jbINQ30FH7mzEjqM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and Lean target preserve the simple connected nontrivial graph convention, odd order, connectedness after every vertex deletion, and the full integer Laplacian restricted away from each sink. The maximal stable vector uses degrees in the original graph. Since the vector is recurrent, an integer solution means it is the identity at that sink by the source quotient and Lemma 3.1. The resulting implication asks for exactly the exclusion in Question 3.5. Proposition 3.2 proves that both listed families occur, and the reported finite search is separate evidence. The canonical registered Lean file is byte-identical to the target at the review coordinates.",
+  "source_digest": "64967eef78d08ec6e19584f5059dad84dbaa24347e1e4e92aac3b071636b43ba",
+  "target_id": "proposition"
+}
